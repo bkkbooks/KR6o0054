@@ -1,0 +1,140 @@
+canonical_identifier: bkk:krp/KR6o0054/T/v1
+canonical_location: https://kanripo.org/bkk/KR6o0054/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 辟支佛因緣論
+  identifiers:
+    krp: KR6o0054
+    cbeta: T32n1650
+    cbeta_old_id: T32n1650
+    authorityid: CA0002404
+    json_key: T1650
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1650.xml
+    old_id: T32n1650
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0054_000-T.yaml, hash: 'sha256:fa3fa72ecea2170832376523d348594e34749ec06bc44b072f1269f266fc1e2f'}
+  - {seq: 1, filename: KR6o0054_001-T.yaml, hash: 'sha256:d87e0916e3763ee190fcfbe3ff4dd7317d1df67d6beb7bc6b1cb13e67c585285'}
+  - {seq: 2, filename: KR6o0054_002-T.yaml, hash: 'sha256:cc03b854badd0617a256519d417a2165dcd90197399bfd93ab2db3bbcc972c1c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6o0054_000-T.markers.yaml, hash: 'sha256:98a9559b5338cb2e1532961ef88c29611bf16d34f0da91557c7cb8bccd61ae34'}
+  - {seq: 1, role: markers, filename: assets/KR6o0054_001-T.markers.yaml, hash: 'sha256:ee03fb7d42a8e086e0db8e015d40cc2bd6c28ebc658fe5305561bb4988697ac5'}
+  - {seq: 2, role: markers, filename: assets/KR6o0054_002-T.markers.yaml, hash: 'sha256:a8eca90f939634484c317abfa79c330e28bac261040d3efba913cf4533b7086e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0054_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4325
+  label: 辟支佛因緣論卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0054_T_001-mulu-1
+    span:
+    - body
+    - 36
+    - 36
+  label: 1 波羅奈國王悟辟支佛緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0054_T_001-mulu-2
+    span:
+    - body
+    - 2151
+    - 2151
+  label: 2 輔相蘇摩悟辟支佛緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0054_T_001-mulu-3
+    span:
+    - body
+    - 3152
+    - 3152
+  label: 3 月愛大臣悟辟支佛緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0054_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 4490
+  label: 辟支佛因緣論卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0054_T_002-mulu-1
+    span:
+    - body
+    - 77
+    - 77
+  label: 4 王舍城大長者悟辟支佛緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0054_T_002-mulu-2
+    span:
+    - body
+    - 931
+    - 931
+  label: 5 波羅奈國王月出悟辟支佛緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0054_T_002-mulu-3
+    span:
+    - body
+    - 1910
+    - 1910
+  label: 6 拘舍彌國王大帝悟辟支佛緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0054_T_002-mulu-4
+    span:
+    - body
+    - 2746
+    - 2746
+  label: 7 拘舍彌國王悟辟支佛緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0054_T_002-mulu-5
+    span:
+    - body
+    - 3324
+    - 3324
+  label: 8 波羅奈國王親軍悟辟支佛緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0054_T_002-mulu-6
+    span:
+    - body
+    - 3993
+    - 3993
+  label: 9 轉輪聖王最小子悟辟支佛緣
+  type: mulu
+  level: 1
+hash: sha256:a2bfb641b40baa1d4350df48b4679c150524f60b0c1a329fadefbf0734d35ba5
